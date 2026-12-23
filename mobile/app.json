@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "NOVA AI",
+    "slug": "nova-ai",
+    "scheme": "novaai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.nova.agent"
+    },
+    "android": {
+      "package": "ai.nova.agent",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
